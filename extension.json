@@ -1,0 +1,13 @@
+{
+  "id": "convoro-mcp",
+  "name": "MCP Server — Connect your AI",
+  "version": "1.0.0",
+  "description": "Turns your Convoro community into an MCP server so you can connect an AI assistant (Claude or any MCP client) directly to your forum. Generate a personal access token, point your AI client at your forum's MCP endpoint, and it can search and read discussions, post and reply, send messages, and (if you're a moderator/admin) moderate — all acting as you and limited to what you're allowed to do.",
+  "author": "Convoro",
+  "convoro": ">=1.42.0",
+  "type": "extension",
+  "premium": false,
+  "namespace": "Convoro\\Ext\\Mcp\\",
+  "provider": "Convoro\\Ext\\Mcp\\McpServiceProvider",
+  "icon": "icon.svg"
+}
